@@ -4,10 +4,6 @@ image: ghcr.io/ericksuper8000-source/poc-backend@sha256:da9ed4e7263034d02a902fd3
 replicaCount: 3
 containerPort: 8080
 containerName: api
-preStopSleepSeconds: 0
-strategy:
-  maxUnavailable: 1
-  maxSurge: 1
 service:
   port: 80
 # El Secret poc-db usa las claves estándar de postgres (POSTGRES_*),
@@ -32,11 +28,8 @@ env:
         key: POSTGRES_DB
   - name: PARTICIPANTE
     value: "Erick Perez"
-  - name: DRAIN_MS
-    value: "0"
 envFromSecrets: []
 probes:
-  readinessEnabled: false
   path:
     startup: /health/live
     readiness: /health/ready
@@ -57,4 +50,4 @@ pdb:
   minAvailable: 2
 ingress:
   enabled: false
-appVersion: v2-broken-2
+appVersion: v2
