@@ -50,7 +50,7 @@ pdb:
   minAvailable: 2
 ingress:
   enabled: false
-appVersion: v2
+appVersion: v2-eso
 externalSecrets:
   enabled: true
   targetSecret: poc-db
