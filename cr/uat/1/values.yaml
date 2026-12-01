@@ -1,6 +1,6 @@
 # Valores del backend para el chart central poc-central/charts/micro.
 name: poc-backend
-image: ghcr.io/ericksuper8000-source/poc-backend@sha256:da9ed4e7263034d02a902fd37db065d5483b731de030c4814e286fc0f1376f7a
+image: ghcr.io/ericksuper8000-source/poc-backend@sha256:023c84c1786794aa3fa5a9e244fc5261af4ed3e090d130fa8139a776509030c3
 replicaCount: 3
 containerPort: 8080
 containerName: api
@@ -50,7 +50,7 @@ pdb:
   minAvailable: 2
 ingress:
   enabled: false
-appVersion: v2-eso
+appVersion: uat1-4-2d140cfd
 externalSecrets:
   enabled: true
   targetSecret: poc-db
