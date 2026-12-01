@@ -50,4 +50,4 @@ pdb:
   minAvailable: 2
 ingress:
   enabled: false
-appVersion: uat1-2-bae6a668
+appVersion: v2
