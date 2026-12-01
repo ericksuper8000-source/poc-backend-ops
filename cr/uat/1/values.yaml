@@ -51,3 +51,7 @@ pdb:
 ingress:
   enabled: false
 appVersion: v2
+externalSecrets:
+  enabled: true
+  targetSecret: poc-db
+  remoteKey: global/postgres-poc
